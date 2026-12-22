@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+data/
+checkpoints/
+logs/
+outputs/
+hf_release/
+*.wav
+*.flac
+*.mp3
+*.parquet
+*.safetensors
+*.pth
+.DS_Store

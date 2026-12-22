@@ -1,0 +1,14 @@
+torch>=2.4.0
+torchaudio>=2.4.0
+voxcpm>=2.0.0
+accelerate>=1.0.0
+transformers>=4.48.0
+datasets>=3.0.0
+huggingface-hub>=0.26.0
+safetensors>=0.4.5
+soundfile>=0.12.1
+librosa>=0.10.2
+pyarrow>=16.0.0
+einops>=0.8.0
+numpy>=1.26.0
+scipy>=1.13.0
